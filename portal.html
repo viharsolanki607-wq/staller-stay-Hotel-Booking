@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>staller stay — Hotel Booking</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#"><span>staller stay</span></a>
+
+      
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        
+      </label>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn primary" href="#book">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Find your perfect stay — comfort, style & value</h1>
+          <p>Book modern rooms, enjoy premium amenities, and flexible cancellation. Best prices guaranteed.</p>
+          <a class="btn primary" href="#book">Check Availability</a>
+        </div>
+
+        <form id="book" class="search-form" aria-label="Search availability">
+          <div class="row">
+            <label>
+              Check-in
+              <input type="date" name="checkin" required />
+            </label>
+            <label>
+              Check-out
+              <input type="date" name="checkout" required />
+            </label>
+          </div>
+
+          <div class="row">
+            <label>
+              Guests
+              <select name="guests">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+              </select>
+            </label>
+           
+            <label>
+              Rooms
+              <select name="rooms">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+              </select>
+            </label>
+          </div>
+
+          <button class="btn accent" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="rooms" class="section container">
+      <h2 class="section-title">Rooms & Suites</h2>
+
+      <div class="rooms-grid">
+        <!-- Room card -->
+        <article class="room-card">
+          <img src="https://picsum.photos/800/500?random=1" alt="Deluxe room" />
+          <div class="room-body">
+            <h3>Deluxe Room</h3>
+            <p>Queen bed · Free Wi-Fi · City view</p>
+            <div class="room-meta">
+              <span class="price">₹3,500 <small>/ night</small></span>
+              <a class="btn small" href="#book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <img src="https://picsum.photos/800/500?random=2" alt="Executive suite" />
+          <div class="room-body">
+            <h3>Executive Suite</h3>
+            <p>King bed · Living area · Complimentary breakfast</p>
+            <div class="room-meta">
+              <span class="price">₹6,800 <small>/ night</small></span>
+              <a class="btn small" href="#book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <img src="https://picsum.photos/800/500?random=3" alt="Family room" />
+          <div class="room-body">
+            <h3>Family Room</h3>
+            <p>Two double beds · Free parking · Kids friendly</p>
+            <div class="room-meta">
+              <span class="price">₹5,200 <small>/ night</small></span>
+              <a class="btn small" href="#book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <img src="https://picsum.photos/800/500?random=4" alt="Studio" />
+          <div class="room-body">
+            <h3>Studio</h3>
+            <p>Compact studio · Kitchenette · Long-stay friendly</p>
+            <div class="room-meta">
+              <span class="price">₹2,800 <small>/ night</small></span>
+              <a class="btn small" href="#book">Book</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="section bg-light">
+      <div class="container about-grid">
+        <div>
+          <h2>About StellarStay</h2>
+          <p>StellarStay blends modern comfort with thoughtful design. Located in the heart of the city, we offer quick access to major attractions and business hubs.</p>
+          <ul class="amenities">
+            <li>Free Wi-Fi</li>
+            <li>24/7 Reception</li>
+            <li>Rooftop pool</li>
+            <li>Gym & Spa</li>
+          </ul>
+        </div>
+        <figure class="about-image">
+          <img src="https://picsum.photos/800/500?random=5" alt="Hotel exterior" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery-grid">
+        <img src="https://picsum.photos/600/400?random=6" alt="gallery" />
+        <img src="https://picsum.photos/600/400?random=7" alt="gallery" />
+        <img src="https://picsum.photos/600/400?random=8" alt="gallery" />
+        <img src="https://picsum.photos/600/400?random=9" alt="gallery" />
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-accent">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact & Location</h2>
+          <p>123 Central Avenue, Downtown — Reach us at <a href="tel:+911234567890">+91 12345 67890</a></p>
+          <p>Email: <a href="mailto:hello@stellarstay.com">hello@stellarstay.com</a></p>
+        </div>
+
+        <form class="contact-form" aria-label="Contact form">
+          <label>
+            Name
+            <input type="text" required />
+          </label>
+          <label>
+            Email
+            <input type="email" required />
+          </label>
+          <label>
+            Message
+            <textarea rows="4" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> StellarStay — All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // small helper for year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
